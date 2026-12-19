@@ -52,3 +52,15 @@ Oleh karena itu, proyek ini bertujuan untuk mengimplementasikan dan membandingka
     <td>delivery_time</td>
   </tr>
 </table>
+
+<h3>5. Algoritma </h3>
+<h4>5.1 Merge Sort Iterative</h4>
+<p>Merge Sort Iterative menggunakan pendekatan Bottom-Up. Algoritma memulai pengurutan dari bagian data berukuran kecil, kemudian menggabungkan bagian-bagian tersebut secara bertahap hingga seluruh data terurut.</p>
+<p>Proses dimulai dengan ukuran subarray 1, kemudian meningkat menjadi 2, 4, 8, dan seterusnya.</p>
+<p>Tahapan:</p>
+<ol>
+  <li>Membagi data menjadi subarray berukuran kecil.</li>
+  <li>Menggabungkan dua subarray yang telah terurut.</li>
+  <li>Meningkatkan ukuran subarray pada iterasi berikutnya.</li>
+  <li>Mengulangi proses hingga seluruh data terurut.</li>
+</ol>
