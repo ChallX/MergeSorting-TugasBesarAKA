@@ -1,8 +1,29 @@
 <h1>Analisis dan Perbandingan Algoritma Merge Sort Iterative dan Recursive pada Amazon Delivery Dataset</h1>
 
-<h3> Deskripsi Proyek </h3>
+<h3>1. Deskripsi Proyek </h3>
 <p>Proyek ini merupakan implementasi dan analisis algoritma Merge Sort menggunakan dua pendekatan, yaitu Iterative (Bottom-Up) dan Recursive (Top-Down). Pengujian dilakukan untuk membandingkan performa kedua algoritma berdasarkan ukuran input, dataset nyata, dan kondisi input yang berbeda.
 
 Studi kasus yang digunakan adalah Amazon Delivery Dataset, dengan fokus pengurutan data berdasarkan atribut delivery_time.
 
 Proyek ini dikembangkan sebagai bagian dari tugas mata kuliah Analisis Kompleksitas Algoritma (AKA).</p>
+
+<h3>2. Latar Belakang</h3>
+<p>Pengurutan data merupakan salah satu operasi penting dalam pengolahan informasi. Pada sistem logistik dan pengiriman, data waktu pengiriman dapat diurutkan untuk membantu proses analisis dan pengelolaan informasi pengiriman.
+
+Merge Sort merupakan algoritma pengurutan berbasis pendekatan Divide and Conquer. Algoritma ini membagi data menjadi bagian yang lebih kecil, mengurutkan setiap bagian, kemudian menggabungkannya kembali hingga seluruh data terurut.
+
+Merge Sort dapat diimplementasikan menggunakan pendekatan rekursif maupun iteratif. Meskipun keduanya memiliki kompleksitas waktu yang sama secara teoritis, perbedaan mekanisme implementasi dapat memengaruhi waktu eksekusi aktual.
+
+Oleh karena itu, proyek ini bertujuan untuk mengimplementasikan dan membandingkan kedua pendekatan Merge Sort melalui pengujian eksperimental.</p>
+
+<h3>3. Tujuan</h3>
+<p>Tujuan dari proyek ini adalah:</p>
+<ul>
+<li>Mengimplementasikan Merge Sort Iterative dan Recursive.</li>
+<li>Memahami mekanisme pengurutan menggunakan pendekatan Divide and Conquer.</li>
+<li>Mengukur running time kedua algoritma pada berbagai ukuran input.</li>
+<li>Membandingkan performa algoritma menggunakan Amazon Delivery Dataset.</li>
+<li>Menguji performa algoritma pada kondisi input terurut, acak, dan terurut terbalik.</li>
+<li>Menganalisis kompleksitas waktu algoritma secara teoritis dan eksperimental.</li>
+<li>Menyediakan aplikasi berbasis web untuk menampilkan hasil sorting, benchmark, dan visualisasi grafik.</li>
+</ul>
