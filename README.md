@@ -27,3 +27,23 @@ Oleh karena itu, proyek ini bertujuan untuk mengimplementasikan dan membandingka
 <li>Menganalisis kompleksitas waktu algoritma secara teoritis dan eksperimental.</li>
 <li>Menyediakan aplikasi berbasis web untuk menampilkan hasil sorting, benchmark, dan visualisasi grafik.</li>
 </ul>
+
+<h3>4. Dataset</h3>
+<p>Dataset yang digunakan adalah Amazon Delivery Dataset.</p>
+<table>
+  <tr>
+    <th>Company</th>
+    <th>Contact</th>
+    <th>Country</th>
+  </tr>
+  <tr>
+    <td>Alfreds Futterkiste</td>
+    <td>Maria Anders</td>
+    <td>Germany</td>
+  </tr>
+  <tr>
+    <td>Centro comercial Moctezuma</td>
+    <td>Francisco Chang</td>
+    <td>Mexico</td>
+  </tr>
+</table>
