@@ -64,3 +64,14 @@ Oleh karena itu, proyek ini bertujuan untuk mengimplementasikan dan membandingka
   <li>Meningkatkan ukuran subarray pada iterasi berikutnya.</li>
   <li>Mengulangi proses hingga seluruh data terurut.</li>
 </ol>
+
+<h4>5.2 Merge Sort Recursive</h4>
+<p>Merge Sort Recursive menggunakan pendekatan Top-Down dengan memanfaatkan rekursi.</p>
+<p>Tahapan:</p>
+<ol>
+  <li>Membagi array menjadi dua bagian.</li>
+  <li>Memanggil fungsi rekursif untuk mengurutkan bagian kiri.</li>
+  <li>Memanggil fungsi rekursif untuk mengurutkan bagian kanan.</li>
+  <li>Menggabungkan kedua bagian yang telah terurut.</li>
+  <li>Mengulangi proses hingga array terurut sepenuhnya.</li>
+</ol>
