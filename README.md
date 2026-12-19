@@ -32,18 +32,19 @@ Oleh karena itu, proyek ini bertujuan untuk mengimplementasikan dan membandingka
 <p>Dataset yang digunakan adalah Amazon Delivery Dataset.</p>
 <table>
   <tr>
-    <th>Company</th>
-    <th>Contact</th>
-    <th>Country</th>
+    <th>Informasi</th>
+    <th>Keterangan</th>
   </tr>
   <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
+    <td>Nama Dataset</td>
+    <td>Jumlah Data</td>
+    <td>Jumlah Atribut</td>
+    <td>Atribut Pengukuran</td>
   </tr>
   <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
-    <td>Mexico</td>
+    <td>Amazon Delivery Dataset</td>
+    <td>43.739 baris</td>
+    <td>16 Kolom</td>
+    <td>delivery_time</td>
   </tr>
 </table>
