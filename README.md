@@ -37,14 +37,18 @@ Oleh karena itu, proyek ini bertujuan untuk mengimplementasikan dan membandingka
   </tr>
   <tr>
     <td>Nama Dataset</td>
-    <td>Jumlah Data</td>
-    <td>Jumlah Atribut</td>
-    <td>Atribut Pengukuran</td>
+    <td>Amazon Delivery Dataset</td>
   </tr>
   <tr>
-    <td>Amazon Delivery Dataset</td>
+    <td>Jumlah Data</td>
     <td>43.739 baris</td>
+  </tr>
+  <tr>
+    <td>Jumlah Atribut</td>
     <td>16 Kolom</td>
+  </tr>
+  <tr>
+    <td>Atribut Pengukuran</td>
     <td>delivery_time</td>
   </tr>
 </table>
