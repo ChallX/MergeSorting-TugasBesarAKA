@@ -75,3 +75,31 @@ Oleh karena itu, proyek ini bertujuan untuk mengimplementasikan dan membandingka
   <li>Menggabungkan kedua bagian yang telah terurut.</li>
   <li>Mengulangi proses hingga array terurut sepenuhnya.</li>
 </ol>
+
+<h3>6. Implementasi</h3>
+<p>Proyek dikembangkan menggunakan Python dengan algoritma Merge Sort yang diimplementasikan secara manual</p>
+<p>Teknologi yang digunakan</p>
+<ul>
+  <li>Python</li>
+  <li>Pandas</li>
+  <li>Streamlit</li>
+  <li>Matploblib</li>
+  <li>OpenPyXL</li>
+  <li>Git dan Github</li>
+</ul>
+
+<h3>7. Pengujian</h3>
+<p>Pengujian dilakukan untuk mengamati performa kedua algoritma pada beberapa skenario.</p>
+<h4>7.1 Benchmark Ukuran Input</h4>
+<p>Pengujian dilakukan pada berbagai ukuran input:</p>
+<ul>
+  <li>100 data</li>
+  <li>500 data</li>
+  <li>1000 data</li>
+  <li>5000 data</li>
+  <li>10000 data</li>
+  <li>20000 data</li>
+  <li>30000 data</li>
+  <li>40000 data</li>
+  <li>43739 data</li>
+</ul>
