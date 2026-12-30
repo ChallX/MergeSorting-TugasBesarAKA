@@ -90,7 +90,7 @@ Grafik Perbandingan Running Time
 
 <p align="center">   <img src="results/worst_case.png" width="850" alt="Grafik Worst Case"> </p>
 
-3.2 Ringkasan Hasil Pengujian
+## 3.2 Ringkasan Hasil Pengujian
 
 Pengujian dilakukan dengan membandingkan waktu eksekusi Binary Search Iterative dan Recursive pada ukuran dataset yang sama.
 
@@ -99,3 +99,6 @@ Hasil benchmark disimpan dalam file results/benchmark_results.csv dan digunakan 
 Berdasarkan hasil pengujian, Binary Search Iterative memiliki waktu eksekusi yang lebih rendah dibandingkan Binary Search Recursive pada beberapa hasil pengukuran.
 
 Namun, perbedaan waktu eksekusi tersebut perlu dianalisis dengan mempertimbangkan karakteristik kedua algoritma dan kompleksitas teoritisnya.
+
+# 4. Analisis Perbandingan Kedua Algoritma
+
