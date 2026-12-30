@@ -64,7 +64,7 @@ with tab1:
             st.metric("Execution Time", f"{execution_time:.6f} ms")
 
             st.dataframe(
-                df.iloc[[index]][["name", "age", "nationality", "club", "position", "overall"]],
+                df.iloc[[index]],
                 use_container_width=True
             )
         else:
